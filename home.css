@@ -1,19 +1,18 @@
+/*Change whole background to a blue-purple color */
 body {
   background-color: #4E6ADF;
 }
 
+/*Change Heading 1 Style */
 h1 {
   color: black;
   text-align: center;
 }
 
+/*Change Paragraph style*/
 p {
   color: red;
   text-align: center;
 }
 
 
-  PageDiv {
-  border-style: solid;
-  border-color: red green blue yellow; /* red top, green right, blue bottom and yellow left */
-}

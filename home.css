@@ -1,8 +1,13 @@
 body {
-  background-color: lightblue;
+  background-color: #4E6ADF;
 }
 
 h1 {
-  color: navy;
-  margin-left: 20px;
+  color: black;
+  text-align: center;
+}
+
+p1 {
+  color: red;
+  text-align: center;
 }

@@ -22,3 +22,8 @@
   color: #fff;
 }
 
+/*Change Heading 1 Style */
+h1 {
+  color: black;
+  text-align: center;
+}

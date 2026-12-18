@@ -2,6 +2,7 @@
 
 /*Button display settings */
 .site-nav ul {
+  align-items: center;
   display: flex;
   gap: 16px;
   list-style: none;

@@ -1,1 +1,23 @@
+/*THIS IS STYLE SHEET FOR EVERY SINGLE PAGE */
+
+/*Button display settings */
+.site-nav ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.site-nav a {
+  display: block;
+  padding: 12px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 600;
+}
+.site-nav a:hover, .site-nav a.active {
+  background: #4E6ADF;
+  color: #fff;
+}
 
